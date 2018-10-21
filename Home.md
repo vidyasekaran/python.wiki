@@ -12,3 +12,6 @@ https://www.alphavantage.co/query?function=TIME_SERIES_INTRADAY&symbol=CUB&inter
 
 Getting huge data in csv
 https://www.alphavantage.co/query?function=TIME_SERIES_DAILY_ADJUSTED&symbol=CUB&apikey=WK0VI0UQ4KOWA57Q&datatype=csv&outputsize=full
+
+Access stock thru Python API
+https://github.com/RomelTorres/alpha_vantage
