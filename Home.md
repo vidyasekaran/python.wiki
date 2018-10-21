@@ -9,3 +9,6 @@ WK0VI0UQ4KOWA57Q
 Examples:
 https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=CUB&apikey=WK0VI0UQ4KOWA57Q
 https://www.alphavantage.co/query?function=TIME_SERIES_INTRADAY&symbol=CUB&interval=5min&apikey=WK0VI0UQ4KOWA57Q
+
+Getting huge data in csv
+https://www.alphavantage.co/query?function=TIME_SERIES_DAILY_ADJUSTED&symbol=CUB&apikey=WK0VI0UQ4KOWA57Q&datatype=csv&outputsize=full
