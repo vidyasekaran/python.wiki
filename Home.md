@@ -15,3 +15,6 @@ https://www.alphavantage.co/query?function=TIME_SERIES_DAILY_ADJUSTED&symbol=CUB
 
 Access stock thru Python API
 https://github.com/RomelTorres/alpha_vantage
+
+Pandas
+https://www.kaggle.com/sohier/tutorial-accessing-data-with-pandas
